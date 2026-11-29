@@ -476,17 +476,24 @@
     "text": "Business Value\nThis analysis can help identify which portfolio projects receive the most attention and which pages may need clearer navigation or stronger calls to action."
   },
   {
-    "objectID": "traffic-analytics.html#current-status",
-    "href": "traffic-analytics.html#current-status",
+    "objectID": "traffic-analytics.html#measurement-status",
+    "href": "traffic-analytics.html#measurement-status",
     "title": "Website Traffic Analytics",
-    "section": "Current Status",
-    "text": "Current Status\nThe website traffic measurement process is currently being developed. As more visitor data becomes available, this page will be updated with GA4 results and visual summaries."
+    "section": "Measurement Status",
+    "text": "Measurement Status\nThe measurement framework for this website is structured around Google Analytics 4 and Google Tag Manager. The goal is to connect traffic sources and visitor behavior with meaningful portfolio actions, such as viewing projects, opening the resume, and exploring the presentation.\nThe current work focuses on measurement design and tracking QA rather than reporting unverified traffic results.\n\nTracking QA\nThe tracking framework is designed to validate:\n\nEvent firing through GTM Preview\nEvent visibility in GA4 DebugView\nEvent parameters, page location, device category, and traffic source\nUTM campaign attribution\nNavigation from the home page to project and resume pages\n\n\n\nMeasurement Limitations\nTraffic volume is currently limited because this is a newly published portfolio website. Therefore, the page does not report final performance conclusions yet. BigQuery export was not enabled during the QA period, so validation was completed through GTM Preview and GA4 DebugView.\nPotential risks include low traffic volume, consent settings, missing UTM parameters, and incomplete event coverage."
   },
   {
-    "objectID": "traffic-analytics.html#dashboard",
-    "href": "traffic-analytics.html#dashboard",
+    "objectID": "traffic-analytics.html#reporting-framework",
+    "href": "traffic-analytics.html#reporting-framework",
     "title": "Website Traffic Analytics",
-    "section": "Dashboard",
-    "text": "Dashboard\nThe Looker Studio dashboard is currently under development and will be added in a future update."
+    "section": "Reporting Framework",
+    "text": "Reporting Framework\nOnce sufficient traffic is available, the analysis will compare:\n\n\n\n\n\n\n\n\nBusiness question\nGA4 measure\nMarketing decision\n\n\n\n\nWhich pages attract the most attention?\nViews and engagement time\nPrioritize strong projects\n\n\nWhich sources bring visitors?\nSession source/medium\nImprove promotion and outreach\n\n\nDo visitors explore the portfolio?\nPage paths and navigation events\nImprove calls to action\n\n\nDo visitors show employer interest?\nResume and project clicks\nStrengthen conversion paths\n\n\n\nThis framework is designed to turn website traffic data into practical recommendations for portfolio structure, content, and job-search outreach."
+  },
+  {
+    "objectID": "traffic-analytics.html#tracking-qa-evidence",
+    "href": "traffic-analytics.html#tracking-qa-evidence",
+    "title": "Website Traffic Analytics",
+    "section": "Tracking QA Evidence",
+    "text": "Tracking QA Evidence\n\nGTM Preview\nGoogle Tag Assistant confirmed that the portfolio website was successfully connected to the Google Tag Manager container.\n\n\n\nGTM Preview showing Tag Assistant Connected"
   }
 ]

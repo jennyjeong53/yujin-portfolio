@@ -146,8 +146,16 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#managerial-questions" id="toc-managerial-questions" class="nav-link" data-scroll-target="#managerial-questions">Managerial Questions</a></li>
   <li><a href="#proposed-analysis" id="toc-proposed-analysis" class="nav-link" data-scroll-target="#proposed-analysis">Proposed Analysis</a></li>
   <li><a href="#business-value" id="toc-business-value" class="nav-link" data-scroll-target="#business-value">Business Value</a></li>
-  <li><a href="#current-status" id="toc-current-status" class="nav-link" data-scroll-target="#current-status">Current Status</a></li>
-  <li><a href="#dashboard" id="toc-dashboard" class="nav-link" data-scroll-target="#dashboard">Dashboard</a></li>
+  <li><a href="#measurement-status" id="toc-measurement-status" class="nav-link" data-scroll-target="#measurement-status">Measurement Status</a>
+  <ul class="collapse">
+  <li><a href="#tracking-qa" id="toc-tracking-qa" class="nav-link" data-scroll-target="#tracking-qa">Tracking QA</a></li>
+  <li><a href="#measurement-limitations" id="toc-measurement-limitations" class="nav-link" data-scroll-target="#measurement-limitations">Measurement Limitations</a></li>
+  </ul></li>
+  <li><a href="#reporting-framework" id="toc-reporting-framework" class="nav-link" data-scroll-target="#reporting-framework">Reporting Framework</a></li>
+  <li><a href="#tracking-qa-evidence" id="toc-tracking-qa-evidence" class="nav-link" data-scroll-target="#tracking-qa-evidence">Tracking QA Evidence</a>
+  <ul class="collapse">
+  <li><a href="#gtm-preview" id="toc-gtm-preview" class="nav-link" data-scroll-target="#gtm-preview">GTM Preview</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -212,15 +220,82 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="business-value">Business Value</h2>
 <p>This analysis can help identify which portfolio projects receive the most attention and which pages may need clearer navigation or stronger calls to action.</p>
 </section>
-<section id="current-status" class="level2">
-<h2 class="anchored" data-anchor-id="current-status">Current Status</h2>
-<p>The website traffic measurement process is currently being developed. As more visitor data becomes available, this page will be updated with GA4 results and visual summaries.</p>
+<section id="measurement-status" class="level2">
+<h2 class="anchored" data-anchor-id="measurement-status">Measurement Status</h2>
+<p>The measurement framework for this website is structured around Google Analytics 4 and Google Tag Manager. The goal is to connect traffic sources and visitor behavior with meaningful portfolio actions, such as viewing projects, opening the resume, and exploring the presentation.</p>
+<p>The current work focuses on measurement design and tracking QA rather than reporting unverified traffic results.</p>
+<section id="tracking-qa" class="level3">
+<h3 class="anchored" data-anchor-id="tracking-qa">Tracking QA</h3>
+<p>The tracking framework is designed to validate:</p>
+<ul>
+<li>Event firing through GTM Preview</li>
+<li>Event visibility in GA4 DebugView</li>
+<li>Event parameters, page location, device category, and traffic source</li>
+<li>UTM campaign attribution</li>
+<li>Navigation from the home page to project and resume pages</li>
+</ul>
 </section>
-<section id="dashboard" class="level2">
-<h2 class="anchored" data-anchor-id="dashboard">Dashboard</h2>
-<p>The Looker Studio dashboard is currently under development and will be added in a future update.</p>
+<section id="measurement-limitations" class="level3">
+<h3 class="anchored" data-anchor-id="measurement-limitations">Measurement Limitations</h3>
+<p>Traffic volume is currently limited because this is a newly published portfolio website. Therefore, the page does not report final performance conclusions yet. BigQuery export was not enabled during the QA period, so validation was completed through GTM Preview and GA4 DebugView.</p>
+<p>Potential risks include low traffic volume, consent settings, missing UTM parameters, and incomplete event coverage.</p>
+</section>
+</section>
+<section id="reporting-framework" class="level2">
+<h2 class="anchored" data-anchor-id="reporting-framework">Reporting Framework</h2>
+<p>Once sufficient traffic is available, the analysis will compare:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Business question</th>
+<th>GA4 measure</th>
+<th>Marketing decision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Which pages attract the most attention?</td>
+<td>Views and engagement time</td>
+<td>Prioritize strong projects</td>
+</tr>
+<tr class="even">
+<td>Which sources bring visitors?</td>
+<td>Session source/medium</td>
+<td>Improve promotion and outreach</td>
+</tr>
+<tr class="odd">
+<td>Do visitors explore the portfolio?</td>
+<td>Page paths and navigation events</td>
+<td>Improve calls to action</td>
+</tr>
+<tr class="even">
+<td>Do visitors show employer interest?</td>
+<td>Resume and project clicks</td>
+<td>Strengthen conversion paths</td>
+</tr>
+</tbody>
+</table>
+<p>This framework is designed to turn website traffic data into practical recommendations for portfolio structure, content, and job-search outreach.</p>
+</section>
+<section id="tracking-qa-evidence" class="level2">
+<h2 class="anchored" data-anchor-id="tracking-qa-evidence">Tracking QA Evidence</h2>
+<section id="gtm-preview" class="level3">
+<h3 class="anchored" data-anchor-id="gtm-preview">GTM Preview</h3>
+<p>Google Tag Assistant confirmed that the portfolio website was successfully connected to the Google Tag Manager container.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="gtm-preview.png" class="img-fluid figure-img"></p>
+<figcaption>GTM Preview showing Tag Assistant Connected</figcaption>
+</figure>
+</div>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
