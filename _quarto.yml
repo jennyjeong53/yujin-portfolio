@@ -32,3 +32,4 @@ format:
     toc: true
     smooth-scroll: true
     code-fold: true
+    include-in-header: gtm-head.html

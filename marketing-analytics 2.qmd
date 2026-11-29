@@ -1,0 +1,30 @@
+---
+title: "Marketing Analytics Projects"
+---
+
+## Disney+ Subscription Plan and Revenue Analysis
+
+This project examines how customer characteristics and device usage relate to subscription-plan choice and revenue.
+
+**Audience:** Product managers, pricing managers, and retention marketers.
+
+**Methods:** Exploratory data analysis, descriptive statistics, visualization, regression analysis, and subscription-plan comparison.
+
+The expected business value is to support customer segmentation, pricing decisions, plan positioning, and retention strategy.
+
+## Avenue Shabu Digital-to-Visit Measurement
+
+This project connects digital actions such as calls, directions, menu views, and reservation clicks with restaurant performance.
+
+### Measurement framework
+
+1. Track high-intent actions through GA4 and Google Tag Manager.
+2. Compare campaign-on and campaign-off periods using Toast POS data.
+3. Control for day of week, seasonality, holidays, and weather.
+4. Evaluate incremental guest covers, revenue lift, cost per visit, and ROAS.
+
+## Interactive Marketing Analytics Storytelling
+
+Analytical findings are only useful when decision-makers can understand the evidence. My presentation work focuses on organizing business context, methods, findings, and recommendations into a concise narrative for a nontechnical audience.
+
+[Open the Reveal.js presentation](presentation.qmd){.btn .btn-primary}

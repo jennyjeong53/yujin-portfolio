@@ -1,0 +1,40 @@
+---
+title: "Resume"
+---
+
+## Professional summary
+
+Digital marketing graduate student with experience in programmatic advertising, digital campaign operations, marketing analytics, and customer-focused measurement. Interested in entertainment, media, and K-pop marketing roles that combine creativity with data-informed decision-making.
+
+## Education
+
+**M.S. Digital Marketing**  
+California State Polytechnic University, Pomona
+
+**B.S. Marketing Management**
+
+## Experience
+
+### Disney — Programmatic Advertising / Campaign Operations
+
+- Supported campaign setup, trafficking, quality assurance, pacing, and reporting.
+- Worked with advertising platforms and campaign information across multiple vendors.
+- Communicated performance information clearly to support campaign decisions.
+
+### Cuckoo America — Digital Marketing
+
+- Supported digital marketing activities, content, and customer-focused communication.
+- Helped connect campaign activity with audience needs and business goals.
+
+## Technical skills
+
+**Advertising:** Amazon DSP, DV360, Campaign Manager 360  
+**Measurement:** GA4, Google Tag Manager, Meta Pixel, Google Business Profile, UTM tracking  
+**Analytics:** R, Quarto, regression, time-series modeling, A/B testing, causal impact analysis  
+**Communication:** Dashboards, presentations, data storytelling, stakeholder recommendations
+
+## Links
+
+- GitHub: [github.com/jennyjeong53](https://github.com/jennyjeong53)
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/jj53/)
+- Resume PDF: [Download my resume](Yujin-Jeong-Resume.pdf){.btn .btn-primary}

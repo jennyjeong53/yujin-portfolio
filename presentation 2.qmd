@@ -1,0 +1,128 @@
+---
+title: "Programmatic Advertising and Ad Operations"
+subtitle: "Lessons from Entertainment Marketing Campaign Operations"
+author: "Yujin Jeong"
+format:
+  revealjs:
+    theme: simple
+    css: presentation.css
+    slide-number: true
+    transition: slide
+    embed-resources: true
+    footer: "Yujin Jeong | Digital Marketing Portfolio"
+---
+
+## Programmatic Advertising and Ad Operations
+
+### Lessons from Entertainment Marketing Campaign Operations
+
+Yujin Jeong  
+M.S. Digital Marketing, Cal Poly Pomona
+
+---
+
+## What Is Programmatic Advertising?
+
+Programmatic advertising uses automated technology to buy and sell digital advertising inventory.
+
+- It helps advertisers reach selected audiences across digital channels.
+- It supports faster campaign execution and more efficient media buying.
+- It can use audience, contextual, device, and performance information for targeting.
+
+In entertainment marketing, programmatic media can help connect audiences with movies, shows, and other content.
+
+---
+
+## DSP and Ad Server
+
+### Demand-Side Platform
+
+- Buys media inventory
+- Applies audience targeting
+- Optimizes campaigns
+- Manages bidding and delivery
+
+### Ad Server
+
+- Stores and delivers creative assets
+- Tracks impressions and clicks
+- Supports campaign performance reporting
+- Helps manage tags and creative versions
+
+The DSP focuses on media buying and optimization, while the ad server supports creative delivery and measurement.
+
+---
+
+## Why Ad Operations Matters
+
+Campaign performance depends on accurate setup before optimization begins.
+
+Key responsibilities include:
+
+- Campaign setup and quality assurance
+- Creative trafficking and tag implementation
+- Reporting and troubleshooting
+- Monitoring delivery and campaign pacing
+
+Careful ad operations helps prevent launch errors and gives the marketing team more reliable performance information.
+
+---
+
+## Programmatic Advertising in Digital Marketing
+
+Programmatic advertising supports several stages of the customer journey.
+
+### Lead generation
+
+Audience targeting can help introduce content to potential viewers.
+
+### Lead harvest
+
+Campaign data can show how audiences interact with ads and landing pages.
+
+### Loyalty building
+
+Retargeting and personalization can support continued engagement.
+
+These stages connect media execution with audience development and measurement.
+
+---
+
+## Key Performance Metrics
+
+Important campaign metrics include:
+
+- Impressions and reach
+- Clicks and click-through rate
+- Cost per click or cost per acquisition
+- Conversions
+- Engagement
+- Delivery and pacing
+
+Metrics should be interpreted in relation to the campaign objective. An awareness campaign may prioritize reach, while a response-focused campaign may emphasize conversions and cost efficiency.
+
+---
+
+## Key Takeaways
+
+1. Programmatic advertising is a data-driven approach to digital media buying.
+2. DSPs and ad servers support different parts of campaign execution.
+3. Accurate setup and quality assurance are important before optimization.
+4. Performance metrics help marketers evaluate delivery, engagement, and campaign efficiency.
+
+My experience with campaign operations showed me how technical accuracy supports broader digital marketing decisions.
+
+---
+
+## Professional Application
+
+This experience connects to my career goal in entertainment and digital marketing.
+
+I can contribute by combining:
+
+- Media and campaign operations
+- Audience-focused marketing strategy
+- Data-informed performance analysis
+- Clear communication with stakeholders
+
+Thank you.
