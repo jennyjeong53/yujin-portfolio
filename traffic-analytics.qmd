@@ -36,10 +36,45 @@ The main metrics include:
 
 This analysis can help identify which portfolio projects receive the most attention and which pages may need clearer navigation or stronger calls to action.
 
-## Current Status
+## Measurement Status
 
-The website traffic measurement process is currently being developed. As more visitor data becomes available, this page will be updated with GA4 results and visual summaries.
+The measurement framework for this website is structured around Google Analytics 4 and Google Tag Manager. The goal is to connect traffic sources and visitor behavior with meaningful portfolio actions, such as viewing projects, opening the resume, and exploring the presentation.
 
-## Dashboard
+The current work focuses on measurement design and tracking QA rather than reporting unverified traffic results.
 
-The Looker Studio dashboard is currently under development and will be added in a future update.
+### Tracking QA
+
+The tracking framework is designed to validate:
+
+- Event firing through GTM Preview
+- Event visibility in GA4 DebugView
+- Event parameters, page location, device category, and traffic source
+- UTM campaign attribution
+- Navigation from the home page to project and resume pages
+
+### Measurement Limitations
+
+Traffic volume is currently limited because this is a newly published portfolio website. Therefore, the page does not report final performance conclusions yet. BigQuery export was not enabled during the QA period, so validation was completed through GTM Preview and GA4 DebugView.
+
+Potential risks include low traffic volume, consent settings, missing UTM parameters, and incomplete event coverage.
+
+## Reporting Framework
+
+Once sufficient traffic is available, the analysis will compare:
+
+| Business question | GA4 measure | Marketing decision |
+|---|---|---|
+| Which pages attract the most attention? | Views and engagement time | Prioritize strong projects |
+| Which sources bring visitors? | Session source/medium | Improve promotion and outreach |
+| Do visitors explore the portfolio? | Page paths and navigation events | Improve calls to action |
+| Do visitors show employer interest? | Resume and project clicks | Strengthen conversion paths |
+
+This framework is designed to turn website traffic data into practical recommendations for portfolio structure, content, and job-search outreach.
+
+## Tracking QA Evidence
+
+### GTM Preview
+
+Google Tag Assistant confirmed that the portfolio website was successfully connected to the Google Tag Manager container.
+
+![GTM Preview showing Tag Assistant Connected](gtm-preview.png)
