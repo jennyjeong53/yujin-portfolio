@@ -1,59 +1,66 @@
 [
   {
-    "objectID": "traffic-analytics.html",
-    "href": "traffic-analytics.html",
-    "title": "Website Traffic Analytics",
+    "objectID": "index 2.html",
+    "href": "index 2.html",
+    "title": "Yujin Jeong",
     "section": "",
-    "text": "This page explains how I plan to measure visitor behavior on my digital marketing portfolio website using Google Analytics 4."
+    "text": "Profile\n\n\n\n\nI am an M.S. Digital Marketing student at Cal Poly Pomona with experience in programmatic advertising, digital campaign operations, marketing analytics, and customer-focused measurement.\nMy goal is to work in entertainment marketing, combining creative storytelling with audience insights and measurable campaign performance.\nView my projects View my resume"
   },
   {
-    "objectID": "traffic-analytics.html#ga4-website-traffic-and-customer-journey-analysis",
-    "href": "traffic-analytics.html#ga4-website-traffic-and-customer-journey-analysis",
-    "title": "Website Traffic Analytics",
+    "objectID": "index 2.html#turning-audience-insight-into-meaningful-marketing-decisions.",
+    "href": "index 2.html#turning-audience-insight-into-meaningful-marketing-decisions.",
+    "title": "Yujin Jeong",
     "section": "",
-    "text": "This page explains how I plan to measure visitor behavior on my digital marketing portfolio website using Google Analytics 4."
+    "text": "I am an M.S. Digital Marketing student at Cal Poly Pomona with experience in programmatic advertising, digital campaign operations, marketing analytics, and customer-focused measurement.\nMy goal is to work in entertainment marketing, combining creative storytelling with audience insights and measurable campaign performance.\nView my projects View my resume"
   },
   {
-    "objectID": "traffic-analytics.html#metrics",
-    "href": "traffic-analytics.html#metrics",
-    "title": "Website Traffic Analytics",
-    "section": "Metrics",
-    "text": "Metrics\nThe main metrics include:\n\nUsers and sessions\nTraffic sources\nDevice category\nPage views\nEngagement time\nMost-viewed pages"
+    "objectID": "index 2.html#what-i-bring",
+    "href": "index 2.html#what-i-bring",
+    "title": "Yujin Jeong",
+    "section": "What I bring",
+    "text": "What I bring\n\n\n\n\n\n\n\nStrength\nExamples\n\n\n\n\nDigital marketing\nPaid media, campaign planning, audience strategy, creative testing\n\n\nMarketing analytics\nGA4, regression, A/B testing, time-series analysis, dashboards\n\n\nCampaign operations\nAmazon DSP, DV360, Campaign Manager 360, QA, pacing, reporting\n\n\nCommunication\nQuarto reports, Reveal.js presentations, stakeholder-focused recommendations"
   },
   {
-    "objectID": "traffic-analytics.html#managerial-questions",
-    "href": "traffic-analytics.html#managerial-questions",
-    "title": "Website Traffic Analytics",
-    "section": "Managerial Questions",
-    "text": "Managerial Questions\n\nWhich traffic sources generate the most engaged visitors?\nHow does visitor behavior differ by device category and page?\nWhich website interactions should be treated as meaningful conversions?"
+    "objectID": "index 2.html#portfolio-focus",
+    "href": "index 2.html#portfolio-focus",
+    "title": "Yujin Jeong",
+    "section": "Portfolio focus",
+    "text": "Portfolio focus\nThis portfolio shows how I connect marketing strategy, data, and communication. The projects include local restaurant marketing, entertainment advertising operations, website traffic analysis, and marketing analytics storytelling."
   },
   {
-    "objectID": "traffic-analytics.html#proposed-analysis",
-    "href": "traffic-analytics.html#proposed-analysis",
-    "title": "Website Traffic Analytics",
-    "section": "Proposed Analysis",
-    "text": "Proposed Analysis\n\nCompare traffic sources and website pages.\nSegment visitor behavior by device category.\nIdentify the pages that receive the most attention.\nDefine and measure high-intent interactions.\nExamine the visitor journey from the Home page to project and resume pages.\nPresent the findings in a clear visual summary."
+    "objectID": "index 2.html#education",
+    "href": "index 2.html#education",
+    "title": "Yujin Jeong",
+    "section": "Education",
+    "text": "Education\n\nM.S. Digital Marketing, California State Polytechnic University, Pomona\nB.S. Marketing Management"
   },
   {
-    "objectID": "traffic-analytics.html#business-value",
-    "href": "traffic-analytics.html#business-value",
-    "title": "Website Traffic Analytics",
-    "section": "Business Value",
-    "text": "Business Value\nThis analysis can help identify which portfolio projects receive the most attention and which pages may need clearer navigation or stronger calls to action."
+    "objectID": "index 2.html#contact",
+    "href": "index 2.html#contact",
+    "title": "Yujin Jeong",
+    "section": "Contact",
+    "text": "Contact\n\nGitHub: github.com/jennyjeong53\nLinkedIn: LinkedIn"
   },
   {
-    "objectID": "traffic-analytics.html#current-status",
-    "href": "traffic-analytics.html#current-status",
-    "title": "Website Traffic Analytics",
-    "section": "Current Status",
-    "text": "Current Status\nThe website traffic measurement process is currently being developed. As more visitor data becomes available, this page will be updated with GA4 results and visual summaries."
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing Projects",
+    "section": "",
+    "text": "Client context: Avenue Shabu is a local restaurant that needs to increase qualified visits and improve demand during off-peak periods.\nTarget audience: The restaurant owner and marketing decision-makers.\n\n\n\nHow can Avenue Shabu reach nearby customers within a three-to-five-mile radius?\nWhich promotions, audiences, and creative formats generate the strongest response?\nHow can paid advertising support reservations and off-peak seat utilization?\n\n\n\n\nThe project combines customer and competitor analysis, local SEO review, audience segmentation, creative A/B testing, UTM campaign planning, and a KPI tree.\n\n\n\nThe strategy is designed to improve local campaign planning, reduce wasted reach, increase high-intent actions, and support more efficient promotional spending."
   },
   {
-    "objectID": "traffic-analytics.html#dashboard",
-    "href": "traffic-analytics.html#dashboard",
-    "title": "Website Traffic Analytics",
-    "section": "Dashboard",
-    "text": "Dashboard\nThe Looker Studio dashboard is currently under development and will be added in a future update."
+    "objectID": "digital-marketing.html#avenue-shabu-local-digital-marketing-strategy",
+    "href": "digital-marketing.html#avenue-shabu-local-digital-marketing-strategy",
+    "title": "Digital Marketing Projects",
+    "section": "",
+    "text": "Client context: Avenue Shabu is a local restaurant that needs to increase qualified visits and improve demand during off-peak periods.\nTarget audience: The restaurant owner and marketing decision-makers.\n\n\n\nHow can Avenue Shabu reach nearby customers within a three-to-five-mile radius?\nWhich promotions, audiences, and creative formats generate the strongest response?\nHow can paid advertising support reservations and off-peak seat utilization?\n\n\n\n\nThe project combines customer and competitor analysis, local SEO review, audience segmentation, creative A/B testing, UTM campaign planning, and a KPI tree.\n\n\n\nThe strategy is designed to improve local campaign planning, reduce wasted reach, increase high-intent actions, and support more efficient promotional spending."
+  },
+  {
+    "objectID": "digital-marketing.html#programmatic-campaign-operations-for-entertainment-marketing",
+    "href": "digital-marketing.html#programmatic-campaign-operations-for-entertainment-marketing",
+    "title": "Digital Marketing Projects",
+    "section": "Programmatic Campaign Operations for Entertainment Marketing",
+    "text": "Programmatic Campaign Operations for Entertainment Marketing\nDuring my Disney internship, I worked with campaign setup and performance information across Amazon DSP, DV360, and Campaign Manager 360.\n\nSkills demonstrated\n\nCampaign trafficking and quality assurance\nPacing and KPI monitoring\nVendor coordination\nPerformance reporting and stakeholder communication\n\nThis experience showed me how careful campaign operations support accurate delivery, timely optimization, and reliable marketing decisions."
   },
   {
     "objectID": "marketing-analytics.html",
@@ -79,6 +86,90 @@
   {
     "objectID": "marketing-analytics.html#interactive-marketing-analytics-storytelling",
     "href": "marketing-analytics.html#interactive-marketing-analytics-storytelling",
+    "title": "Marketing Analytics Projects",
+    "section": "Interactive Marketing Analytics Storytelling",
+    "text": "Interactive Marketing Analytics Storytelling\nAnalytical findings are only useful when decision-makers can understand the evidence. My presentation work focuses on organizing business context, methods, findings, and recommendations into a concise narrative for a nontechnical audience.\nOpen the Reveal.js presentation"
+  },
+  {
+    "objectID": "presentation 2.html#programmatic-advertising-and-ad-operations",
+    "href": "presentation 2.html#programmatic-advertising-and-ad-operations",
+    "title": "Programmatic Advertising and Ad Operations",
+    "section": "Programmatic Advertising and Ad Operations",
+    "text": "Programmatic Advertising and Ad Operations\nLessons from Entertainment Marketing Campaign Operations\nYujin Jeong\nM.S. Digital Marketing, Cal Poly Pomona"
+  },
+  {
+    "objectID": "presentation 2.html#what-is-programmatic-advertising",
+    "href": "presentation 2.html#what-is-programmatic-advertising",
+    "title": "Programmatic Advertising and Ad Operations",
+    "section": "What Is Programmatic Advertising?",
+    "text": "What Is Programmatic Advertising?\nProgrammatic advertising uses automated technology to buy and sell digital advertising inventory.\n\nIt helps advertisers reach selected audiences across digital channels.\nIt supports faster campaign execution and more efficient media buying.\nIt can use audience, contextual, device, and performance information for targeting.\n\nIn entertainment marketing, programmatic media can help connect audiences with movies, shows, and other content."
+  },
+  {
+    "objectID": "presentation 2.html#dsp-and-ad-server",
+    "href": "presentation 2.html#dsp-and-ad-server",
+    "title": "Programmatic Advertising and Ad Operations",
+    "section": "DSP and Ad Server",
+    "text": "DSP and Ad Server\nDemand-Side Platform\n\nBuys media inventory\nApplies audience targeting\nOptimizes campaigns\nManages bidding and delivery\n\nAd Server\n\nStores and delivers creative assets\nTracks impressions and clicks\nSupports campaign performance reporting\nHelps manage tags and creative versions\n\nThe DSP focuses on media buying and optimization, while the ad server supports creative delivery and measurement."
+  },
+  {
+    "objectID": "presentation 2.html#why-ad-operations-matters",
+    "href": "presentation 2.html#why-ad-operations-matters",
+    "title": "Programmatic Advertising and Ad Operations",
+    "section": "Why Ad Operations Matters",
+    "text": "Why Ad Operations Matters\nCampaign performance depends on accurate setup before optimization begins.\nKey responsibilities include:\n\nCampaign setup and quality assurance\nCreative trafficking and tag implementation\nReporting and troubleshooting\nMonitoring delivery and campaign pacing\n\nCareful ad operations helps prevent launch errors and gives the marketing team more reliable performance information."
+  },
+  {
+    "objectID": "presentation 2.html#programmatic-advertising-in-digital-marketing",
+    "href": "presentation 2.html#programmatic-advertising-in-digital-marketing",
+    "title": "Programmatic Advertising and Ad Operations",
+    "section": "Programmatic Advertising in Digital Marketing",
+    "text": "Programmatic Advertising in Digital Marketing\nProgrammatic advertising supports several stages of the customer journey.\nLead generation\nAudience targeting can help introduce content to potential viewers.\nLead harvest\nCampaign data can show how audiences interact with ads and landing pages.\nLoyalty building\nRetargeting and personalization can support continued engagement.\nThese stages connect media execution with audience development and measurement."
+  },
+  {
+    "objectID": "presentation 2.html#key-performance-metrics",
+    "href": "presentation 2.html#key-performance-metrics",
+    "title": "Programmatic Advertising and Ad Operations",
+    "section": "Key Performance Metrics",
+    "text": "Key Performance Metrics\nImportant campaign metrics include:\n\nImpressions and reach\nClicks and click-through rate\nCost per click or cost per acquisition\nConversions\nEngagement\nDelivery and pacing\n\nMetrics should be interpreted in relation to the campaign objective. An awareness campaign may prioritize reach, while a response-focused campaign may emphasize conversions and cost efficiency."
+  },
+  {
+    "objectID": "presentation 2.html#key-takeaways",
+    "href": "presentation 2.html#key-takeaways",
+    "title": "Programmatic Advertising and Ad Operations",
+    "section": "Key Takeaways",
+    "text": "Key Takeaways\n\nProgrammatic advertising is a data-driven approach to digital media buying.\nDSPs and ad servers support different parts of campaign execution.\nAccurate setup and quality assurance are important before optimization.\nPerformance metrics help marketers evaluate delivery, engagement, and campaign efficiency.\n\nMy experience with campaign operations showed me how technical accuracy supports broader digital marketing decisions."
+  },
+  {
+    "objectID": "presentation 2.html#professional-application",
+    "href": "presentation 2.html#professional-application",
+    "title": "Programmatic Advertising and Ad Operations",
+    "section": "Professional Application",
+    "text": "Professional Application\nThis experience connects to my career goal in entertainment and digital marketing.\nI can contribute by combining:\n\nMedia and campaign operations\nAudience-focused marketing strategy\nData-informed performance analysis\nClear communication with stakeholders\n\nThank you."
+  },
+  {
+    "objectID": "marketing-analytics 2.html",
+    "href": "marketing-analytics 2.html",
+    "title": "Marketing Analytics Projects",
+    "section": "",
+    "text": "This project examines how customer characteristics and device usage relate to subscription-plan choice and revenue.\nAudience: Product managers, pricing managers, and retention marketers.\nMethods: Exploratory data analysis, descriptive statistics, visualization, regression analysis, and subscription-plan comparison.\nThe expected business value is to support customer segmentation, pricing decisions, plan positioning, and retention strategy."
+  },
+  {
+    "objectID": "marketing-analytics 2.html#disney-subscription-plan-and-revenue-analysis",
+    "href": "marketing-analytics 2.html#disney-subscription-plan-and-revenue-analysis",
+    "title": "Marketing Analytics Projects",
+    "section": "",
+    "text": "This project examines how customer characteristics and device usage relate to subscription-plan choice and revenue.\nAudience: Product managers, pricing managers, and retention marketers.\nMethods: Exploratory data analysis, descriptive statistics, visualization, regression analysis, and subscription-plan comparison.\nThe expected business value is to support customer segmentation, pricing decisions, plan positioning, and retention strategy."
+  },
+  {
+    "objectID": "marketing-analytics 2.html#avenue-shabu-digital-to-visit-measurement",
+    "href": "marketing-analytics 2.html#avenue-shabu-digital-to-visit-measurement",
+    "title": "Marketing Analytics Projects",
+    "section": "Avenue Shabu Digital-to-Visit Measurement",
+    "text": "Avenue Shabu Digital-to-Visit Measurement\nThis project connects digital actions such as calls, directions, menu views, and reservation clicks with restaurant performance.\n\nMeasurement framework\n\nTrack high-intent actions through GA4 and Google Tag Manager.\nCompare campaign-on and campaign-off periods using Toast POS data.\nControl for day of week, seasonality, holidays, and weather.\nEvaluate incremental guest covers, revenue lift, cost per visit, and ROAS."
+  },
+  {
+    "objectID": "marketing-analytics 2.html#interactive-marketing-analytics-storytelling",
+    "href": "marketing-analytics 2.html#interactive-marketing-analytics-storytelling",
     "title": "Marketing Analytics Projects",
     "section": "Interactive Marketing Analytics Storytelling",
     "text": "Interactive Marketing Analytics Storytelling\nAnalytical findings are only useful when decision-makers can understand the evidence. My presentation work focuses on organizing business context, methods, findings, and recommendations into a concise narrative for a nontechnical audience.\nOpen the Reveal.js presentation"
@@ -182,6 +273,27 @@
     "text": "Professional Application\nThis experience connects to my career goal in entertainment and digital marketing.\nI can contribute by combining:\n\nMedia and campaign operations\nAudience-focused marketing strategy\nData-informed performance analysis\nClear communication with stakeholders\n\nThank you."
   },
   {
+    "objectID": "digital-marketing 2.html",
+    "href": "digital-marketing 2.html",
+    "title": "Digital Marketing Projects",
+    "section": "",
+    "text": "Client context: Avenue Shabu is a local restaurant that needs to increase qualified visits and improve demand during off-peak periods.\nTarget audience: The restaurant owner and marketing decision-makers.\n\n\n\nHow can Avenue Shabu reach nearby customers within a three-to-five-mile radius?\nWhich promotions, audiences, and creative formats generate the strongest response?\nHow can paid advertising support reservations and off-peak seat utilization?\n\n\n\n\nThe project combines customer and competitor analysis, local SEO review, audience segmentation, creative A/B testing, UTM campaign planning, and a KPI tree.\n\n\n\nThe strategy is designed to improve local campaign planning, reduce wasted reach, increase high-intent actions, and support more efficient promotional spending."
+  },
+  {
+    "objectID": "digital-marketing 2.html#avenue-shabu-local-digital-marketing-strategy",
+    "href": "digital-marketing 2.html#avenue-shabu-local-digital-marketing-strategy",
+    "title": "Digital Marketing Projects",
+    "section": "",
+    "text": "Client context: Avenue Shabu is a local restaurant that needs to increase qualified visits and improve demand during off-peak periods.\nTarget audience: The restaurant owner and marketing decision-makers.\n\n\n\nHow can Avenue Shabu reach nearby customers within a three-to-five-mile radius?\nWhich promotions, audiences, and creative formats generate the strongest response?\nHow can paid advertising support reservations and off-peak seat utilization?\n\n\n\n\nThe project combines customer and competitor analysis, local SEO review, audience segmentation, creative A/B testing, UTM campaign planning, and a KPI tree.\n\n\n\nThe strategy is designed to improve local campaign planning, reduce wasted reach, increase high-intent actions, and support more efficient promotional spending."
+  },
+  {
+    "objectID": "digital-marketing 2.html#programmatic-campaign-operations-for-entertainment-marketing",
+    "href": "digital-marketing 2.html#programmatic-campaign-operations-for-entertainment-marketing",
+    "title": "Digital Marketing Projects",
+    "section": "Programmatic Campaign Operations for Entertainment Marketing",
+    "text": "Programmatic Campaign Operations for Entertainment Marketing\nDuring my Disney internship, I worked with campaign setup and performance information across Amazon DSP, DV360, and Campaign Manager 360.\n\nSkills demonstrated\n\nCampaign trafficking and quality assurance\nPacing and KPI monitoring\nVendor coordination\nPerformance reporting and stakeholder communication\n\nThis experience showed me how careful campaign operations support accurate delivery, timely optimization, and reliable marketing decisions."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Yujin Jeong",
@@ -224,24 +336,157 @@
     "text": "Contact\n\nGitHub: github.com/jennyjeong53\nLinkedIn: LinkedIn"
   },
   {
-    "objectID": "digital-marketing.html",
-    "href": "digital-marketing.html",
-    "title": "Digital Marketing Projects",
+    "objectID": "traffic-analytics 2.html",
+    "href": "traffic-analytics 2.html",
+    "title": "Website Traffic Analytics",
     "section": "",
-    "text": "Client context: Avenue Shabu is a local restaurant that needs to increase qualified visits and improve demand during off-peak periods.\nTarget audience: The restaurant owner and marketing decision-makers.\n\n\n\nHow can Avenue Shabu reach nearby customers within a three-to-five-mile radius?\nWhich promotions, audiences, and creative formats generate the strongest response?\nHow can paid advertising support reservations and off-peak seat utilization?\n\n\n\n\nThe project combines customer and competitor analysis, local SEO review, audience segmentation, creative A/B testing, UTM campaign planning, and a KPI tree.\n\n\n\nThe strategy is designed to improve local campaign planning, reduce wasted reach, increase high-intent actions, and support more efficient promotional spending."
+    "text": "This page explains how I plan to measure visitor behavior on my digital marketing portfolio website using Google Analytics 4."
   },
   {
-    "objectID": "digital-marketing.html#avenue-shabu-local-digital-marketing-strategy",
-    "href": "digital-marketing.html#avenue-shabu-local-digital-marketing-strategy",
-    "title": "Digital Marketing Projects",
+    "objectID": "traffic-analytics 2.html#ga4-website-traffic-and-customer-journey-analysis",
+    "href": "traffic-analytics 2.html#ga4-website-traffic-and-customer-journey-analysis",
+    "title": "Website Traffic Analytics",
     "section": "",
-    "text": "Client context: Avenue Shabu is a local restaurant that needs to increase qualified visits and improve demand during off-peak periods.\nTarget audience: The restaurant owner and marketing decision-makers.\n\n\n\nHow can Avenue Shabu reach nearby customers within a three-to-five-mile radius?\nWhich promotions, audiences, and creative formats generate the strongest response?\nHow can paid advertising support reservations and off-peak seat utilization?\n\n\n\n\nThe project combines customer and competitor analysis, local SEO review, audience segmentation, creative A/B testing, UTM campaign planning, and a KPI tree.\n\n\n\nThe strategy is designed to improve local campaign planning, reduce wasted reach, increase high-intent actions, and support more efficient promotional spending."
+    "text": "This page explains how I plan to measure visitor behavior on my digital marketing portfolio website using Google Analytics 4."
   },
   {
-    "objectID": "digital-marketing.html#programmatic-campaign-operations-for-entertainment-marketing",
-    "href": "digital-marketing.html#programmatic-campaign-operations-for-entertainment-marketing",
-    "title": "Digital Marketing Projects",
-    "section": "Programmatic Campaign Operations for Entertainment Marketing",
-    "text": "Programmatic Campaign Operations for Entertainment Marketing\nDuring my Disney internship, I worked with campaign setup and performance information across Amazon DSP, DV360, and Campaign Manager 360.\n\nSkills demonstrated\n\nCampaign trafficking and quality assurance\nPacing and KPI monitoring\nVendor coordination\nPerformance reporting and stakeholder communication\n\nThis experience showed me how careful campaign operations support accurate delivery, timely optimization, and reliable marketing decisions."
+    "objectID": "traffic-analytics 2.html#metrics",
+    "href": "traffic-analytics 2.html#metrics",
+    "title": "Website Traffic Analytics",
+    "section": "Metrics",
+    "text": "Metrics\nThe main metrics include:\n\nUsers and sessions\nTraffic sources\nDevice category\nPage views\nEngagement time\nMost-viewed pages"
+  },
+  {
+    "objectID": "traffic-analytics 2.html#managerial-questions",
+    "href": "traffic-analytics 2.html#managerial-questions",
+    "title": "Website Traffic Analytics",
+    "section": "Managerial Questions",
+    "text": "Managerial Questions\n\nWhich traffic sources generate the most engaged visitors?\nHow does visitor behavior differ by device category and page?\nWhich website interactions should be treated as meaningful conversions?"
+  },
+  {
+    "objectID": "traffic-analytics 2.html#proposed-analysis",
+    "href": "traffic-analytics 2.html#proposed-analysis",
+    "title": "Website Traffic Analytics",
+    "section": "Proposed Analysis",
+    "text": "Proposed Analysis\n\nCompare traffic sources and website pages.\nSegment visitor behavior by device category.\nIdentify the pages that receive the most attention.\nDefine and measure high-intent interactions.\nExamine the visitor journey from the Home page to project and resume pages.\nPresent the findings in a clear visual summary."
+  },
+  {
+    "objectID": "traffic-analytics 2.html#business-value",
+    "href": "traffic-analytics 2.html#business-value",
+    "title": "Website Traffic Analytics",
+    "section": "Business Value",
+    "text": "Business Value\nThis analysis can help identify which portfolio projects receive the most attention and which pages may need clearer navigation or stronger calls to action."
+  },
+  {
+    "objectID": "traffic-analytics 2.html#current-status",
+    "href": "traffic-analytics 2.html#current-status",
+    "title": "Website Traffic Analytics",
+    "section": "Current Status",
+    "text": "Current Status\nThe website traffic measurement process is currently being developed. As more visitor data becomes available, this page will be updated with GA4 results and visual summaries."
+  },
+  {
+    "objectID": "traffic-analytics 2.html#dashboard",
+    "href": "traffic-analytics 2.html#dashboard",
+    "title": "Website Traffic Analytics",
+    "section": "Dashboard",
+    "text": "Dashboard\nThe Looker Studio dashboard is currently under development and will be added in a future update."
+  },
+  {
+    "objectID": "resume 2.html",
+    "href": "resume 2.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Digital marketing graduate student with experience in programmatic advertising, digital campaign operations, marketing analytics, and customer-focused measurement. Interested in entertainment, media, and K-pop marketing roles that combine creativity with data-informed decision-making."
+  },
+  {
+    "objectID": "resume 2.html#professional-summary",
+    "href": "resume 2.html#professional-summary",
+    "title": "Resume",
+    "section": "",
+    "text": "Digital marketing graduate student with experience in programmatic advertising, digital campaign operations, marketing analytics, and customer-focused measurement. Interested in entertainment, media, and K-pop marketing roles that combine creativity with data-informed decision-making."
+  },
+  {
+    "objectID": "resume 2.html#education",
+    "href": "resume 2.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\nM.S. Digital Marketing\nCalifornia State Polytechnic University, Pomona\nB.S. Marketing Management"
+  },
+  {
+    "objectID": "resume 2.html#experience",
+    "href": "resume 2.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\n\nDisney — Programmatic Advertising / Campaign Operations\n\nSupported campaign setup, trafficking, quality assurance, pacing, and reporting.\nWorked with advertising platforms and campaign information across multiple vendors.\nCommunicated performance information clearly to support campaign decisions.\n\n\n\nCuckoo America — Digital Marketing\n\nSupported digital marketing activities, content, and customer-focused communication.\nHelped connect campaign activity with audience needs and business goals."
+  },
+  {
+    "objectID": "resume 2.html#technical-skills",
+    "href": "resume 2.html#technical-skills",
+    "title": "Resume",
+    "section": "Technical skills",
+    "text": "Technical skills\nAdvertising: Amazon DSP, DV360, Campaign Manager 360\nMeasurement: GA4, Google Tag Manager, Meta Pixel, Google Business Profile, UTM tracking\nAnalytics: R, Quarto, regression, time-series modeling, A/B testing, causal impact analysis\nCommunication: Dashboards, presentations, data storytelling, stakeholder recommendations"
+  },
+  {
+    "objectID": "resume 2.html#links",
+    "href": "resume 2.html#links",
+    "title": "Resume",
+    "section": "Links",
+    "text": "Links\n\nGitHub: github.com/jennyjeong53\nLinkedIn: LinkedIn\nResume PDF: Download my resume"
+  },
+  {
+    "objectID": "traffic-analytics.html",
+    "href": "traffic-analytics.html",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "This page explains how I plan to measure visitor behavior on my digital marketing portfolio website using Google Analytics 4."
+  },
+  {
+    "objectID": "traffic-analytics.html#ga4-website-traffic-and-customer-journey-analysis",
+    "href": "traffic-analytics.html#ga4-website-traffic-and-customer-journey-analysis",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "This page explains how I plan to measure visitor behavior on my digital marketing portfolio website using Google Analytics 4."
+  },
+  {
+    "objectID": "traffic-analytics.html#metrics",
+    "href": "traffic-analytics.html#metrics",
+    "title": "Website Traffic Analytics",
+    "section": "Metrics",
+    "text": "Metrics\nThe main metrics include:\n\nUsers and sessions\nTraffic sources\nDevice category\nPage views\nEngagement time\nMost-viewed pages"
+  },
+  {
+    "objectID": "traffic-analytics.html#managerial-questions",
+    "href": "traffic-analytics.html#managerial-questions",
+    "title": "Website Traffic Analytics",
+    "section": "Managerial Questions",
+    "text": "Managerial Questions\n\nWhich traffic sources generate the most engaged visitors?\nHow does visitor behavior differ by device category and page?\nWhich website interactions should be treated as meaningful conversions?"
+  },
+  {
+    "objectID": "traffic-analytics.html#proposed-analysis",
+    "href": "traffic-analytics.html#proposed-analysis",
+    "title": "Website Traffic Analytics",
+    "section": "Proposed Analysis",
+    "text": "Proposed Analysis\n\nCompare traffic sources and website pages.\nSegment visitor behavior by device category.\nIdentify the pages that receive the most attention.\nDefine and measure high-intent interactions.\nExamine the visitor journey from the Home page to project and resume pages.\nPresent the findings in a clear visual summary."
+  },
+  {
+    "objectID": "traffic-analytics.html#business-value",
+    "href": "traffic-analytics.html#business-value",
+    "title": "Website Traffic Analytics",
+    "section": "Business Value",
+    "text": "Business Value\nThis analysis can help identify which portfolio projects receive the most attention and which pages may need clearer navigation or stronger calls to action."
+  },
+  {
+    "objectID": "traffic-analytics.html#current-status",
+    "href": "traffic-analytics.html#current-status",
+    "title": "Website Traffic Analytics",
+    "section": "Current Status",
+    "text": "Current Status\nThe website traffic measurement process is currently being developed. As more visitor data becomes available, this page will be updated with GA4 results and visual summaries."
+  },
+  {
+    "objectID": "traffic-analytics.html#dashboard",
+    "href": "traffic-analytics.html#dashboard",
+    "title": "Website Traffic Analytics",
+    "section": "Dashboard",
+    "text": "Dashboard\nThe Looker Studio dashboard is currently under development and will be added in a future update."
   }
 ]
