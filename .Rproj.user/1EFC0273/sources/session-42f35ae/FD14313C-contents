@@ -70,3 +70,11 @@ Once sufficient traffic is available, the analysis will compare:
 | Do visitors show employer interest? | Resume and project clicks | Strengthen conversion paths |
 
 This framework is designed to turn website traffic data into practical recommendations for portfolio structure, content, and job-search outreach.
+
+## Tracking QA Evidence
+
+### GTM Preview
+
+Google Tag Assistant confirmed that the portfolio website was successfully connected to the Google Tag Manager container.
+
+![GTM Preview showing Tag Assistant Connected](gtm-preview.png)

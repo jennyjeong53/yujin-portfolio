@@ -3,7 +3,7 @@
     "path": "~/Desktop/서류/MSDM 대학원/2026 FALL MSDM/IBM 6500/PORTFOLIO/portfolio_site_template/traffic-analytics.qmd",
     "project_path": "traffic-analytics.qmd",
     "type": "quarto_markdown",
-    "hash": "0",
+    "hash": "3658604021",
     "contents": "",
     "dirty": true,
     "created": 1795249018815.0,
@@ -12,15 +12,15 @@
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "71,145",
-        "scrollLine": "58"
+        "cursorPosition": "79,47",
+        "scrollLine": "66"
     },
     "folds": "",
     "lastKnownWriteTime": 1795918576,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1795919127895,
+    "last_content_update": 1795922878943,
     "read_only": false,
     "read_only_alternatives": []
 }
