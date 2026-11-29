@@ -1,0 +1,36 @@
+---
+title: "Digital Marketing Projects"
+---
+
+## Avenue Shabu Local Digital Marketing Strategy
+
+**Client context:** Avenue Shabu is a local restaurant that needs to increase qualified visits and improve demand during off-peak periods.
+
+**Target audience:** The restaurant owner and marketing decision-makers.
+
+### Business questions
+
+- How can Avenue Shabu reach nearby customers within a three-to-five-mile radius?
+- Which promotions, audiences, and creative formats generate the strongest response?
+- How can paid advertising support reservations and off-peak seat utilization?
+
+### Proposed approach
+
+The project combines customer and competitor analysis, local SEO review, audience segmentation, creative A/B testing, UTM campaign planning, and a KPI tree.
+
+### Expected impact
+
+The strategy is designed to improve local campaign planning, reduce wasted reach, increase high-intent actions, and support more efficient promotional spending.
+
+## Programmatic Campaign Operations for Entertainment Marketing
+
+During my Disney internship, I worked with campaign setup and performance information across Amazon DSP, DV360, and Campaign Manager 360.
+
+### Skills demonstrated
+
+- Campaign trafficking and quality assurance
+- Pacing and KPI monitoring
+- Vendor coordination
+- Performance reporting and stakeholder communication
+
+This experience showed me how careful campaign operations support accurate delivery, timely optimization, and reliable marketing decisions.

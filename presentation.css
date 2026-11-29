@@ -1,0 +1,79 @@
+.reveal {
+  color: #263754;
+  font-family: "Aptos", "Helvetica Neue", Arial, sans-serif;
+  font-size: 30px;
+  background: #fbfaf8;
+}
+
+.reveal .slides {
+  text-align: left;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  color: #20355f;
+  letter-spacing: -0.02em;
+  text-transform: none;
+}
+
+.reveal h1 {
+  font-size: 2.2em;
+  line-height: 1.05;
+  font-weight: 700;
+}
+
+.reveal h2 {
+  font-size: 1.55em;
+  margin-bottom: 0.55em;
+  border-bottom: 4px solid #d9d2c8;
+  padding-bottom: 0.25em;
+}
+
+.reveal h3 {
+  font-size: 0.9em;
+  color: #b45f4b;
+  margin-bottom: 0.25em;
+}
+
+.reveal p,
+.reveal li {
+  line-height: 1.35;
+}
+
+.reveal li::marker {
+  color: #b45f4b;
+}
+
+.reveal strong {
+  color: #b45f4b;
+}
+
+.reveal .slides section:first-child {
+  border-left: 9px solid #20355f;
+  padding-left: 0.8em;
+}
+
+.reveal .slides section:first-child h1 {
+  max-width: 850px;
+}
+
+.reveal .slides section:first-child h3 {
+  color: #b45f4b;
+  font-weight: 500;
+}
+
+.reveal .slide-number {
+  color: #20355f;
+  background: transparent;
+  font-size: 0.55em;
+}
+
+.reveal .footer {
+  color: #77736e;
+  font-size: 0.55em;
+}
+
+.reveal section[data-background-color] h2 {
+  border-bottom-color: rgba(255, 255, 255, 0.35);
+}

@@ -1,0 +1,40 @@
+---
+title: "Yujin Jeong"
+subtitle: "Digital Marketing | Marketing Analytics | Entertainment Marketing"
+---
+
+::: {.hero}
+
+![Profile](profile.jpg){width=220}
+
+## Turning audience insight into meaningful marketing decisions.
+
+I am an M.S. Digital Marketing student at Cal Poly Pomona with experience in programmatic advertising, digital campaign operations, marketing analytics, and customer-focused measurement.
+
+My goal is to work in entertainment marketing, combining creative storytelling with audience insights and measurable campaign performance.
+
+[View my projects](digital-marketing.qmd){.btn .btn-primary} [View my resume](resume.qmd){.btn .btn-outline-primary}
+:::
+
+## What I bring
+
+| Strength | Examples |
+|---|---|
+| Digital marketing | Paid media, campaign planning, audience strategy, creative testing |
+| Marketing analytics | GA4, regression, A/B testing, time-series analysis, dashboards |
+| Campaign operations | Amazon DSP, DV360, Campaign Manager 360, QA, pacing, reporting |
+| Communication | Quarto reports, Reveal.js presentations, stakeholder-focused recommendations |
+
+## Portfolio focus
+
+This portfolio shows how I connect marketing strategy, data, and communication. The projects include local restaurant marketing, entertainment advertising operations, website traffic analysis, and marketing analytics storytelling.
+
+## Education
+
+- **M.S. Digital Marketing**, California State Polytechnic University, Pomona
+- **B.S. Marketing Management**
+
+## Contact
+
+- GitHub: [github.com/jennyjeong53](https://github.com/jennyjeong53)
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/jj53/)

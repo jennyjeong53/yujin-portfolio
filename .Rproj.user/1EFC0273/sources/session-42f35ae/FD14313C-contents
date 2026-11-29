@@ -1,0 +1,45 @@
+---
+title: "Website Traffic Analytics"
+---
+
+## GA4 Website Traffic and Customer Journey Analysis
+
+This page explains how I plan to measure visitor behavior on my digital marketing portfolio website using Google Analytics 4.
+
+## Metrics
+
+The main metrics include:
+
+- Users and sessions
+- Traffic sources
+- Device category
+- Page views
+- Engagement time
+- Most-viewed pages
+
+## Managerial Questions
+
+- Which traffic sources generate the most engaged visitors?
+- How does visitor behavior differ by device category and page?
+- Which website interactions should be treated as meaningful conversions?
+
+## Proposed Analysis
+
+- Compare traffic sources and website pages.
+- Segment visitor behavior by device category.
+- Identify the pages that receive the most attention.
+- Define and measure high-intent interactions.
+- Examine the visitor journey from the Home page to project and resume pages.
+- Present the findings in a clear visual summary.
+
+## Business Value
+
+This analysis can help identify which portfolio projects receive the most attention and which pages may need clearer navigation or stronger calls to action.
+
+## Current Status
+
+The website traffic measurement process is currently being developed. As more visitor data becomes available, this page will be updated with GA4 results and visual summaries.
+
+## Dashboard
+
+The Looker Studio dashboard is currently under development and will be added in a future update.
